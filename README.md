@@ -21,8 +21,8 @@ Movie Lokka is a modern web application built with **Next.js 15**, **TypeScript*
 
 ## Images
 
-[1](./app_pics/1.png)
-[2](./app_pics/2.png)
+![1](./app_pics/1.png)
+![2](./app_pics/2.png)
 
 ---
 
